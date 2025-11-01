@@ -1,12 +1,16 @@
-#ifndef NODOLISTA_HPP
-#define NODOLISTA_HPP
+#include "Aficionado.hpp"
 
 class NodoLista
 {
 public:
-	NodoLista();
+	NodoLista(Aficionado* a, NodoLista* sig = nullptr);
 	~NodoLista();
+	
+private: 
+	Aficionado* af;
+	NodoLista* siguiente;
+	friend class Lista;
 
 };
 
-#endif // NODOLISTA_HPP
+typedef NodoLista* pnodoLista;

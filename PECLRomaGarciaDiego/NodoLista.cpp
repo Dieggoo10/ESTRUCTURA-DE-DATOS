@@ -1,7 +1,9 @@
 #include "NodoLista.hpp"
 
-NodoLista::NodoLista()
+NodoLista::NodoLista(Aficionado* a, NodoLista* sig)
 {
+	af = a;
+	siguiente = sig;
 }
 
 NodoLista::~NodoLista()

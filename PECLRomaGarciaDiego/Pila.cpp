@@ -36,9 +36,9 @@ Aficionado* Pila::extraer() {
 
 void Pila::mostrar() { //Metodo encargado de mostrar la informacion del puntero
 	pnodoPila aux = ultimo; //Declara un puntero que empieza apuntando al tope de la fila
-	cout << "\tEl contenido de la pila es: "; 
+	cout << "\tEl contenido de la pila es:\n"; 
 	while(aux) { //Mientras haya nodos en la pila el puntero aux avanza al siguiente nodo de la pila
-		cout << "-> " << aux->af;
+		aux->af->mostrar();
 		aux = aux->siguiente;
 	}
 	cout << endl;

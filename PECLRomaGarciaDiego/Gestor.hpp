@@ -21,7 +21,10 @@ public:
 	void buscarAficionados(); //Opción I
 	void reiniciar(); //Opción J
 	int AficionadosEnPila(); //Muestra la longitud de la pila
-	
+	int SociosEnCola(); //Muestra la longitud de la cola Socios
+	int SimpatizantesEnCola(); //Muestra la longitud de la cola Simpatizantes
+	int AficionadosEnLista();
+	void buscarAficionadosLista();	
 	
 private:
 	Pila pilaAficionados;

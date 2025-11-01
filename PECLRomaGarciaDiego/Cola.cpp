@@ -27,9 +27,9 @@ void Cola::insertar(Aficionado* a) {
 void Cola::mostrar() {
 	
 	pnodoCola aux = primero;
-	cout << "\tEl contenido de la cola es: ";
+	cout << "\tEl contenido de la cola es:\n";
 	while(aux) {
-		cout << "-> " << aux-> af;
+		aux->af->mostrar();
 		aux = aux->siguiente;
 	}
 	cout << endl;
