@@ -62,14 +62,16 @@ void Lista::insertarAfPorFechas(Aficionado* af) {
 	longitud++;
 }
 
-void Lista::eliminarPrimero() {
+Aficionado* Lista::eliminarPrimero() {
 	if (vacia()) 
-		return;
+		return nullptr;
+		
 	NodoLista* temp = primero;
+	Aficionado* dato = temp->af;
 	primero = primero -> siguiente;
-	delete temp->af;
-	delete temp;
 	longitud--;
+	delete temp;
+	return dato;
 }
 
 void Lista::mostrar() {
@@ -93,7 +95,7 @@ void Lista::mostrarAficionadospedidos() {
 	NodoLista* primerSimpatizante = nullptr;
 	NodoLista* ultimoAficionado = nullptr;
 	
-	//Primer aficionado en acceder = al primero de la lista
+	
 	
 	cout << "Primer aficionado en acceder: " << endl;
 	primero->af->mostrar();

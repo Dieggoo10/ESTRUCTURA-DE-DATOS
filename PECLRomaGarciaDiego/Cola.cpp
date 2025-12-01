@@ -50,9 +50,6 @@ Aficionado* Cola::eliminar() {
 	return a;
 }
 
-Aficionado* Cola::verPrimero(){
-	return primero->af;
-}
 
 int Cola::getLongitud() {
 	return this->longitud;

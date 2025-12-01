@@ -8,7 +8,6 @@ public:
 	void insertar(Aficionado* a);
 	Aficionado* eliminar();
 	void mostrar();
-	Aficionado* verPrimero();
 	int getLongitud();
 
 private:

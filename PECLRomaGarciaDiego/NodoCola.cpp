@@ -1,5 +1,5 @@
 #include "NodoCola.hpp"
-#include "Aficionado.hpp"
+
 
 NodoCola::NodoCola(Aficionado* a, NodoCola* sig)
 {

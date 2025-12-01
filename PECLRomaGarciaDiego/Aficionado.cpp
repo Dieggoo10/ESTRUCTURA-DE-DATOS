@@ -7,7 +7,7 @@ using namespace std;
 Aficionado::Aficionado(int id)
 {
 	this->id = id;
-	this->hllegada = (rand()%60); //Genera hllegada aleatoria entre el 0 y el 59
+	this->hllegada = (rand()%60); 
 	this->socio = (id % 2 == 0);
 }
 

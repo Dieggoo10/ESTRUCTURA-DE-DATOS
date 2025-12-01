@@ -1,10 +1,11 @@
 #include "NodoArbol.hpp"
 
-NodoArbol::NodoArbol()
+NodoArbol::NodoArbol(Aficionado* afi)
 {
+    this->afi = afi;
+    this->izq = nullptr;
+    this->der = nullptr;
 }
 
-NodoArbol::~NodoArbol()
-{
-}
+NodoArbol::~NodoArbol() {}
 

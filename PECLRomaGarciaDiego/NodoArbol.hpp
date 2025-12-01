@@ -1,12 +1,19 @@
 #ifndef NODOARBOL_HPP
 #define NODOARBOL_HPP
-
+#include <iostream>
+#include "Aficionado.hpp"
 class NodoArbol
 {
 public:
-	NodoArbol();
-	~NodoArbol();
+    NodoArbol(Aficionado* af);
+    ~NodoArbol();
 
+private:
+    Aficionado* afi; // Aquí se almacenan enteros pero en vuestra práctica lo tenéis que cambiar
+    NodoArbol* izq;
+    NodoArbol* der;
+
+    friend class Arbol;
 };
-
+typedef NodoArbol* pnodoAbb;
 #endif // NODOARBOL_HPP

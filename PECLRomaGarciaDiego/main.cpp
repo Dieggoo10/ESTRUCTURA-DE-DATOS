@@ -15,7 +15,7 @@ int main(int argc, char** argv)
 			 << "\n\tAficionados en las colas:\n \t\tSocios-> " << gestor.SociosEnCola() << "\tSimpatizantes-> "
 			 << gestor.SimpatizantesEnCola()
 			 << " \n\tAficionados en la lista -> " << gestor.AficionadosEnLista()
-			 << "\n\tAficionados en el arbol -> " << 0							  /*gestor.AficionadosEnArbol()*/
+			 << "\n\tAficionados en el arbol -> " << gestor.AficionadosEnArbol()
 			 << "\n";
 		cout << "\t----------------------------------------------------------------"
 				"------\n\n";
@@ -87,13 +87,13 @@ int main(int argc, char** argv)
 			gestor.reiniciar();
 			break;
 		case 'K':
-			//...;
+			gestor.creardibujarArbol();
 			break;
 		case 'L':
-			//...;
+			gestor.sociosordId();
 			break;
 		case 'M':
-			//...;
+			gestor.simpatizantesordId();
 			break;
 		case 'N':
 			//...;

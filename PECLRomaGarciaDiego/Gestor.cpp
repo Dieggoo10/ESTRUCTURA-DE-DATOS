@@ -1,6 +1,5 @@
 #include "Gestor.hpp"
 #include <iostream>
-#include <cstdlib>
 #include <algorithm>
 
 using namespace std;
@@ -18,14 +17,14 @@ void Gestor::genera10Aficionados() {
     int n = 10;
     int ids[n];
 
-    // 1. Genera los 10 IDs únicos y consecutivos
+    
     for (int i = 0; i < n; ++i)
         ids[i] = idminima + i;
 
-    // 2. Mezcla el orden de los IDs
+    
     random_shuffle(ids, ids + n);
 
-    // 3. Crea los aficionados, asigna atributos y los inserta en la pila
+    
     for (int i = 0; i < n; ++i) {
 
         Aficionado* afic = new Aficionado(ids[i]);
@@ -132,6 +131,10 @@ void Gestor::reiniciar() {
 			Aficionado* aficio = colaSimpatizantes.eliminar();
 			delete aficio;
 	}
+	while(listaAcceso.getLongitud() > 0) {
+		Aficionado* aficio = listaAcceso.eliminarPrimero();
+		delete aficio;
+	}
 	
 	idminima = 1;
 	idmaxima = 10;
@@ -159,6 +162,41 @@ void Gestor::buscarAficionadosLista() {
 	listaAcceso.mostrarAficionadospedidos();
 	
 }
+
+void Gestor::creardibujarArbol() {
+	
+	Aficionado* ficticio = new Aficionado(0);
+	
+	ArbolBinario.insertar(ficticio);
+	
+	while(!listaAcceso.vacia()) {
+		Aficionado* af = listaAcceso.eliminarPrimero();
+		
+		if (af != ficticio)
+			ArbolBinario.insertarK(af);
+			
+	}
+	
+	ArbolBinario.dibujar();
+}
+
+int Gestor::AficionadosEnArbol() {
+	
+	return 0;
+	
+}
+
+void Gestor::sociosordId() {
+	
+	return ArbolBinario.mostrarSociosOrdenados();
+}
+
+void Gestor::simpatizantesordId() {
+	
+	return ArbolBinario.mostrarSimpatizantesOrdenados();
+	
+}
+
 Gestor::~Gestor()
 {
 }

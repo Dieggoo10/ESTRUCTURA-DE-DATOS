@@ -14,7 +14,7 @@ public:
 	bool vacia();
 	int getLongitud();
 	void insertarAfPorFechas(Aficionado* af);
-	void eliminarPrimero();
+	Aficionado* eliminarPrimero();
 	void mostrar();
 	void mostrarAficionadospedidos();
 

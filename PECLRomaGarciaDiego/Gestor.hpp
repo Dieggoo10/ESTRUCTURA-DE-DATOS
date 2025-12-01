@@ -2,7 +2,7 @@
 #include "Cola.hpp"
 #include "Lista.hpp"
 #include "Aficionado.hpp"
-
+#include "Arbol.hpp"
 class Gestor
 {
 public:
@@ -10,27 +10,33 @@ public:
 	~Gestor();
 	
 	
-	void genera10Aficionados(); //Opción A
-	void muestraAficionados(); //Opción B
-	void borraAficionadosPila(); //Opción C
-	void encolarAficionados(); //Opción D
-	void muestraSociosCola(); //Opción E
-	void muestraSimpatizantesCola(); //Opción F
-	void borraAficionadosColas(); //Opción G 
-	void enlistarAficionados(); //Opción H
-	void buscarAficionados(); //Opción I
-	void reiniciar(); //Opción J
-	int AficionadosEnPila(); //Muestra la longitud de la pila
-	int SociosEnCola(); //Muestra la longitud de la cola Socios
-	int SimpatizantesEnCola(); //Muestra la longitud de la cola Simpatizantes
+	void genera10Aficionados(); 
+	void muestraAficionados(); 
+	void borraAficionadosPila(); 
+	void encolarAficionados(); 
+	void muestraSociosCola(); 
+	void muestraSimpatizantesCola(); 
+	void borraAficionadosColas();  
+	void enlistarAficionados(); 
+	void buscarAficionadosLista(); 
+	void reiniciar(); 
+	int AficionadosEnPila(); 
+	int SociosEnCola(); 
+	int SimpatizantesEnCola(); 
 	int AficionadosEnLista();
-	void buscarAficionadosLista();	
+	void creardibujarArbol();
+	int AficionadosEnArbol();
+	void sociosordId();
+	void simpatizantesordId();
+	
+		
 	
 private:
 	Pila pilaAficionados;
 	Cola colaSocios;
 	Cola colaSimpatizantes;
 	Lista listaAcceso;
+	Arbol ArbolBinario;
 	
 	int idminima;
 	int idmaxima;
